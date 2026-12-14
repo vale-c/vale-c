@@ -7,7 +7,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" width="100%" alt="SUBJECT: VALE C. · DESIGNATION: ADMIN · CLASS: WEB TEAM LEAD · AFFIL: PHOTOROOM · LOC: PARIS // ITALY" />
+  <img src="assets/header-dark.svg" width="100%" alt="SUBJECT: VALE C. · DESIGNATION: ADMIN · CLASS: ENGINEERING MANAGER · AFFIL: PHOTOROOM · LOC: PARIS // ITALY" />
 </picture>
 
 <div align="center">
@@ -33,7 +33,7 @@
 
 ```ts
 const vale = {
-  role:       "Web Team Lead @ Photoroom",
+  role:       "Engineering Manager @ Photoroom",
   base:       "Paris ⇄ Italy",
   building:   "AI-powered editing experiences on the web",
   loves:      ["agentic coding", "AI tooling", "design systems", "a11y"],
